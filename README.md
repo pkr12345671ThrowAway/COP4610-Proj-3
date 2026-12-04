@@ -4,10 +4,6 @@ A user-space, shell-like program that mounts a FAT32 image file and lets the use
 inspect and change it with simple commands (`info`, `cd`, `ls`, `mkdir`, `creat`,
 `open`, `read`, `write`, `mv`, `rm`, ...) without corrupting the image.
 
-> **Status:** Parts 1, 3 and 5 (Pragun) are implemented. Parts 2, 4 and 6 (Luis) are
-> still stubs that print "not implemented yet". Until they land, `write` cannot be used
-> (it needs `open`), and everything happens in the root directory (no `cd`).
-
 ## Group Members (Group 14)
 - **Pragun Kapur**
 - **Luis Dominguez**
@@ -105,8 +101,7 @@ fat32.img/> exit
 ```
 
 ## Bugs
-- None known in Parts 1, 3 and 5. Parts 2, 4 and 6 are not implemented yet.
-
+- None known 
 ## Considerations
 - Names are 1-11 characters (letters, digits and `! # $ % & ' ( ) - @ ^ _ \` { } ~`),
   have no extension, and are stored in upper case; lookups ignore case.
