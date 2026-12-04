@@ -1,0 +1,2 @@
+# Keep Unix line endings so the Makefile and sources build cleanly on linprog
+* text=auto eol=lf
